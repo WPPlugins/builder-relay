@@ -1,0 +1,17 @@
+#adminmenu #toplevel_page_builder-relay .wp-submenu a[href*="page=builder-relay-get-pro"] {
+	font-weight: 600;
+	color: #fff !important;
+	margin: 6px 10px 8px;
+	display: block;
+	text-align: center;
+	border-radius: 3px;
+	background-color: #2271b1;
+	transition: background-color 0.2s ease;
+}
+
+#adminmenu #toplevel_page_builder-relay .wp-submenu a[href*="page=builder-relay-get-pro"]:hover,
+#adminmenu #toplevel_page_builder-relay .wp-submenu a[href*="page=builder-relay-get-pro"]:focus,
+#adminmenu #toplevel_page_builder-relay .wp-submenu a[href*="page=builder-relay-get-pro"].current {
+	background-color: #135e96;
+	box-shadow: none;
+}

@@ -1,0 +1,1059 @@
+# Copyright (C) 2026 Nexbrin
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Builder Relay 0.2.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/builder-relay\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-05T11:28:32+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: builder-relay\n"
+
+#. Plugin Name of the plugin
+#: builder-relay.php
+#: src/Admin/Admin_Page.php:48
+#: src/Admin/Admin_Page.php:49
+#: src/Admin/Admin_Page.php:59
+#: src/Admin/Admin_Page.php:266
+#: src/Admin/Pattern_Library.php:64
+msgid "Builder Relay"
+msgstr ""
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+#: builder-relay.php
+msgid "https://nexbrin.com"
+msgstr ""
+
+#. Description of the plugin
+#: builder-relay.php
+msgid "Share Gutenberg block patterns and synced blocks between two WordPress sites."
+msgstr ""
+
+#. Author of the plugin
+#: builder-relay.php
+msgid "Nexbrin"
+msgstr ""
+
+#: builder-relay.php:31
+msgid "Another copy of Builder Relay is already active. Keep one folder named builder-relay and deactivate the extra copy (GitHub zips often unpack as builder-relay-BR-2-…)."
+msgstr ""
+
+#: src/Adapters/Gutenberg_Adapter.php:59
+msgid "Gutenberg patterns and blocks"
+msgstr ""
+
+#: src/Adapters/Gutenberg_Adapter.php:112
+msgid "That Gutenberg block or pattern was not found."
+msgstr ""
+
+#: src/Adapters/Gutenberg_Adapter.php:141
+msgid "The item has no block content."
+msgstr ""
+
+#: src/Adapters/Gutenberg_Adapter.php:156
+msgid "Untitled"
+msgstr ""
+
+#: src/Admin/Account_Screen.php:54
+#: src/Admin/Account_Screen.php:150
+msgid "Connect"
+msgstr ""
+
+#: src/Admin/Account_Screen.php:55
+msgid "Open Builder Relay Cloud"
+msgstr ""
+
+#: src/Admin/Account_Screen.php:56
+#: src/Cloud/Rest_Controller.php:196
+msgid "Check the consent box before connecting."
+msgstr ""
+
+#: src/Admin/Account_Screen.php:57
+msgid "Starting…"
+msgstr ""
+
+#: src/Admin/Account_Screen.php:58
+msgid "Complete Connect in the Builder Relay Cloud tab that opened. This page updates when you finish."
+msgstr ""
+
+#: src/Admin/Account_Screen.php:59
+#: src/Admin/Account_Screen.php:172
+msgid "Disconnect"
+msgstr ""
+
+#: src/Admin/Account_Screen.php:60
+#: src/Admin/Cloud_Cards.php:116
+msgid "Connected"
+msgstr ""
+
+#: src/Admin/Account_Screen.php:61
+msgid "Not connected"
+msgstr ""
+
+#: src/Admin/Account_Screen.php:62
+msgid "Disconnected. Local Gutenberg pairing still works."
+msgstr ""
+
+#: src/Admin/Account_Screen.php:64
+msgid "Not connected. Extra pairs require Nexbrin Cloud."
+msgstr ""
+
+#: src/Admin/Account_Screen.php:65
+msgid "Not connected. Gutenberg pairing works without an account."
+msgstr ""
+
+#: src/Admin/Account_Screen.php:66
+msgid "Not connected. Debug Cloud mock starts after you click Connect."
+msgstr ""
+
+#. translators: %s: Account email or store name.
+#: src/Admin/Account_Screen.php:68
+msgid "You're connected as %s."
+msgstr ""
+
+#. translators: %s: Plan label from Cloud.
+#: src/Admin/Account_Screen.php:70
+msgid "Plan: %s"
+msgstr ""
+
+#. translators: %s: Maximum connections from entitlements.
+#: src/Admin/Account_Screen.php:72
+msgid "Connections allowed on this plan: %s"
+msgstr ""
+
+#. translators: %s: Maximum servers from entitlements.
+#: src/Admin/Account_Screen.php:74
+msgid "Servers: %s"
+msgstr ""
+
+#. translators: %s: Maximum clients from entitlements.
+#: src/Admin/Account_Screen.php:76
+msgid "Clients: %s"
+msgstr ""
+
+#: src/Admin/Account_Screen.php:77
+#: src/Admin/Account_Screen.php:158
+msgid "Resync from Cloud"
+msgstr ""
+
+#: src/Admin/Account_Screen.php:78
+msgid "Cloud pairs were applied."
+msgstr ""
+
+#: src/Admin/Account_Screen.php:93
+msgid "Nexbrin Cloud"
+msgstr ""
+
+#: src/Admin/Account_Screen.php:98
+msgid "Status:"
+msgstr ""
+
+#: src/Admin/Account_Screen.php:99
+#: src/Admin/Admin_Page.php:328
+msgid "Loading…"
+msgstr ""
+
+#: src/Admin/Account_Screen.php:102
+msgid "My Account"
+msgstr ""
+
+#: src/Admin/Account_Screen.php:114
+msgid "The first site pair is local and does not need an account. Extra pairs are stored on Nexbrin Cloud and limited by your plan."
+msgstr ""
+
+#: src/Admin/Account_Screen.php:116
+msgid "Gutenberg pairing between two WordPress sites is local and does not need an account. Connect is optional. On Nexbrin Cloud you can see which of your sites serve or receive, and how often a client pulled from a library."
+msgstr ""
+
+#: src/Admin/Account_Screen.php:121
+msgid "If you connect, this site sends its URL, site name, and site identifier. No WordPress password, customers, or admin email."
+msgstr ""
+
+#. translators: 1: Terms URL, 2: Privacy URL.
+#: src/Admin/Account_Screen.php:129
+msgid "Terms: %1$s · Privacy: %2$s"
+msgstr ""
+
+#: src/Admin/Account_Screen.php:130
+msgid "Terms"
+msgstr ""
+
+#: src/Admin/Account_Screen.php:131
+msgid "Privacy"
+msgstr ""
+
+#: src/Admin/Account_Screen.php:146
+msgid "I consent to connect this site to Nexbrin Cloud."
+msgstr ""
+
+#: src/Admin/Account_Screen.php:164
+msgid "This site shares its connections with Nexbrin Cloud. Open My Account to pick serve or receive, invite another account, and see pull counts. Extra pairs created in Cloud appear here automatically."
+msgstr ""
+
+#: src/Admin/Account_Screen.php:166
+msgid "This site shares its connections with Nexbrin Cloud (URL, site name, and pair list — not tokens or passwords). Open My Account to pick which sites serve or receive and to see how often clients pulled."
+msgstr ""
+
+#: src/Admin/Account_Screen.php:171
+msgid "Want to disconnect for any reason?"
+msgstr ""
+
+#: src/Admin/Account_Screen.php:182
+msgid "Pro is active"
+msgstr ""
+
+#: src/Admin/Account_Screen.php:183
+msgid "Builder Relay Pro"
+msgstr ""
+
+#: src/Admin/Account_Screen.php:189
+msgid "Builder Relay Pro is active on this site"
+msgstr ""
+
+#: src/Admin/Account_Screen.php:190
+msgid "Pro adds more builders and extra site pairs"
+msgstr ""
+
+#: src/Admin/Account_Screen.php:196
+msgid "Gutenberg pairing stays local. Pro adds Elementor and Beaver Builder support, plus Multisite, page sync, and more connections. Cloud never disables pairs you already have."
+msgstr ""
+
+#: src/Admin/Account_Screen.php:198
+msgid "This plugin already includes a complete Gutenberg pair. Builder Relay Pro adds support for Elementor and Beaver Builder, plus Multisite, page sync, and more site connections."
+msgstr ""
+
+#: src/Admin/Account_Screen.php:203
+#: src/Admin/Pro_Cards.php:89
+msgid "Works with Elementor"
+msgstr ""
+
+#: src/Admin/Account_Screen.php:204
+#: src/Admin/Pro_Cards.php:96
+msgid "Works with Beaver Builder"
+msgstr ""
+
+#: src/Admin/Account_Screen.php:205
+#: src/Admin/Pro_Cards.php:103
+msgid "WordPress page sync"
+msgstr ""
+
+#: src/Admin/Account_Screen.php:206
+msgid "Multisite hub"
+msgstr ""
+
+#: src/Admin/Account_Screen.php:207
+msgid "Extra pairs via Cloud"
+msgstr ""
+
+#: src/Admin/Account_Screen.php:213
+msgid "Open nexbrin.com"
+msgstr ""
+
+#: src/Admin/Account_Screen.php:214
+msgid "Upgrade now"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:60
+#: src/Admin/Admin_Page.php:82
+#: src/Admin/Admin_Page.php:290
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:91
+msgid "Get Builder Relay Pro"
+msgstr ""
+
+#. translators: %s: Number of library items.
+#: src/Admin/Admin_Page.php:152
+msgid "Library updated (%s item(s)). Gutenberg is in the inserter. Elementor and Beaver templates sync into those builders. Import is only for pages."
+msgstr ""
+
+#. translators: %s: Number of library items.
+#: src/Admin/Admin_Page.php:155
+msgid "Library updated (%s item(s)). Gutenberg patterns are in the inserter."
+msgstr ""
+
+#: src/Admin/Admin_Page.php:166
+msgid "Copied."
+msgstr ""
+
+#: src/Admin/Admin_Page.php:167
+msgid "Working…"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:168
+msgid "Testing…"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:169
+msgid "Saving…"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:170
+msgid "Updating…"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:171
+msgid "Removing…"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:172
+msgid "Pinging the remote site…"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:173
+msgid "Reachable"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:174
+#: src/Admin/Admin_Page.php:232
+msgid "Remote site"
+msgstr ""
+
+#. translators: %s: Remote site name.
+#: src/Admin/Admin_Page.php:176
+msgid "Connection is reachable (%s)."
+msgstr ""
+
+#: src/Admin/Admin_Page.php:177
+msgid "Connection updated."
+msgstr ""
+
+#: src/Admin/Admin_Page.php:178
+msgid "Connection removed."
+msgstr ""
+
+#: src/Admin/Admin_Page.php:179
+msgid "Remove this connection? The other site will no longer appear in the inserter."
+msgstr ""
+
+#: src/Admin/Admin_Page.php:180
+msgid "Connected. Refresh the library to load remote patterns."
+msgstr ""
+
+#: src/Admin/Admin_Page.php:182
+msgid "Refresh this site"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:183
+msgid "Settings saved."
+msgstr ""
+
+#: src/Admin/Admin_Page.php:184
+msgid "Export ready."
+msgstr ""
+
+#: src/Admin/Admin_Page.php:185
+msgid "Choose a JSON package first."
+msgstr ""
+
+#: src/Admin/Admin_Page.php:186
+msgid "That file is not valid JSON."
+msgstr ""
+
+#. translators: %s: Number of imported items.
+#: src/Admin/Admin_Page.php:188
+msgid "Imported %s item(s)."
+msgstr ""
+
+#: src/Admin/Admin_Page.php:189
+msgid "Import finished with errors."
+msgstr ""
+
+#: src/Admin/Admin_Page.php:190
+msgid "Import failed."
+msgstr ""
+
+#: src/Admin/Admin_Page.php:191
+msgid "Request failed."
+msgstr ""
+
+#: src/Admin/Admin_Page.php:192
+msgid "The site returned an unexpected response."
+msgstr ""
+
+#: src/Admin/Admin_Page.php:193
+msgid "No remote connection yet. Create a pairing code on the source site, then add it here."
+msgstr ""
+
+#: src/Admin/Admin_Page.php:194
+msgid "No remote items yet. Refresh after you add a connection."
+msgstr ""
+
+#: src/Admin/Admin_Page.php:195
+msgid "No activity yet."
+msgstr ""
+
+#: src/Admin/Admin_Page.php:196
+msgid "Site"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:197
+msgid "Direction"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:198
+msgid "Status"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:199
+msgid "Title"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:200
+msgid "Type"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:201
+msgid "When"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:202
+msgid "Level"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:203
+msgid "Message"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:204
+msgid "Active"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:205
+msgid "Paused"
+msgstr ""
+
+#. translators: %s: Timestamp.
+#: src/Admin/Admin_Page.php:207
+msgid "Last OK %s"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:208
+msgid "Test"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:209
+msgid "Pause"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:210
+msgid "Resume"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:211
+msgid "Both ways"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:212
+msgid "Remove"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:213
+msgid "Import page"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:214
+msgid "Imported"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:215
+msgid "In library"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:216
+#: src/Admin/Admin_Page.php:351
+msgid "Search title or site…"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:217
+#: src/Admin/Admin_Page.php:354
+msgid "All"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:218
+#: src/Admin/Admin_Page.php:355
+msgid "Pages"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:219
+#: src/Admin/Admin_Page.php:223
+#: src/Admin/Admin_Page.php:356
+msgid "Gutenberg"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:220
+#: src/Admin/Admin_Page.php:224
+#: src/Admin/Admin_Page.php:357
+msgid "Elementor"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:221
+#: src/Admin/Admin_Page.php:358
+msgid "Beaver"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:222
+msgid "Pages to import"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:225
+msgid "Beaver Builder"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:226
+msgid "Block"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:227
+msgid "Page"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:228
+msgid "Page template"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:229
+msgid "Section"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:230
+msgid "Container"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:231
+msgid "Beaver page"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:233
+msgid "No items match that search or filter."
+msgstr ""
+
+#: src/Admin/Admin_Page.php:234
+msgid "site(s)"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:235
+msgid "item(s)"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:236
+msgid "page(s) to import"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:237
+msgid "showing"
+msgstr ""
+
+#. translators: %s: Item count.
+#: src/Admin/Admin_Page.php:239
+msgid "%s item(s)"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:240
+msgid "Give this code to the other site:"
+msgstr ""
+
+#. translators: 1: Minutes until expiry, 2: Site URL.
+#: src/Admin/Admin_Page.php:242
+msgid "Expires in %1$s minutes. This site: %2$s"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:243
+msgid "Copy code"
+msgstr ""
+
+#. translators: %s: Site UUID.
+#: src/Admin/Admin_Page.php:245
+msgid "Site ID %s"
+msgstr ""
+
+#. translators: %s: Pairing code.
+#: src/Admin/Admin_Page.php:247
+msgid " Pairing code for the other site: %s"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:272
+msgid "Share Gutenberg block patterns and synced blocks with one other WordPress site. No account required."
+msgstr ""
+
+#: src/Admin/Admin_Page.php:288
+#: src/Admin/Admin_Page.php:329
+msgid "Connections"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:289
+msgid "Library"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:291
+msgid "Files"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:292
+msgid "Activity"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:298
+msgid "Serve a pairing code"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:299
+msgid "On the site that owns the patterns, create a code. Enter it on the other site within 30 minutes."
+msgstr ""
+
+#: src/Admin/Admin_Page.php:301
+msgid "Create pairing code"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:306
+msgid "Receive from another site"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:307
+msgid "Enter the source site URL and the pairing code it generated."
+msgstr ""
+
+#: src/Admin/Admin_Page.php:309
+msgid "Source site URL"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:313
+msgid "Pairing code"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:317
+msgid "Add connection"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:327
+msgid "This site"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:336
+msgid "Remote library"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:336
+msgid "Remote Gutenberg library"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:340
+msgid "Refresh library updates every enabled pair. Use Refresh this site on a card to update only that pair. Gutenberg, Elementor, and Beaver templates land in those libraries. Import a page only when you want a real page on this site."
+msgstr ""
+
+#: src/Admin/Admin_Page.php:342
+msgid "Refresh pulls patterns from the paired site into this site’s block inserter (category: Builder Relay). Import copies a pattern onto this site as a synced block."
+msgstr ""
+
+#: src/Admin/Admin_Page.php:347
+msgid "Refresh library"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:350
+msgid "Search library"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:353
+msgid "Filter library"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:369
+msgid "Sync switches"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:370
+msgid "These are operational controls, not paid locks. Turning them off pauses sharing until you turn them back on."
+msgstr ""
+
+#: src/Admin/Admin_Page.php:376
+msgid "Serve this site’s library to paired sites"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:377
+msgid "Serve this site’s Gutenberg library to the paired site"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:386
+msgid "Receive remote libraries on this site"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:387
+msgid "Receive a remote Gutenberg library on this site"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:394
+msgid "Refresh paired libraries once a day (WordPress cron)"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:397
+msgid "Daily refresh uses the same rules as Refresh library: templates update automatically; pages still wait for Import. Turn this off if you only want a manual refresh."
+msgstr ""
+
+#: src/Admin/Admin_Page.php:399
+msgid "Save settings"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:406
+msgid "Export a local synced block"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:407
+msgid "Enter the ID of a reusable / synced block (wp_block) on this site."
+msgstr ""
+
+#: src/Admin/Admin_Page.php:409
+msgid "Block ID"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:411
+msgid "Download JSON"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:415
+msgid "Import a Builder Relay package"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:417
+msgid "JSON file"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:421
+msgid "Import package"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:428
+msgid "Recent activity"
+msgstr ""
+
+#: src/Admin/Admin_Page.php:429
+msgid "Tokens and passwords are never stored in this log."
+msgstr ""
+
+#: src/Admin/Cloud_Cards.php:34
+msgid "Cloud capabilities"
+msgstr ""
+
+#. translators: %s: plan_label from Cloud.
+#: src/Admin/Cloud_Cards.php:42
+msgid "This site is connected to Nexbrin Cloud (%s). Gutenberg pairing still works if you disconnect."
+msgstr ""
+
+#: src/Admin/Cloud_Cards.php:47
+msgid "This site is connected to Nexbrin Cloud. Gutenberg pairing still works if you disconnect."
+msgstr ""
+
+#: src/Admin/Cloud_Cards.php:50
+msgid "These Cloud services are optional. Gutenberg pairing between two WordPress sites works without an account."
+msgstr ""
+
+#: src/Admin/Cloud_Cards.php:58
+msgid "Choose client and server"
+msgstr ""
+
+#: src/Admin/Cloud_Cards.php:59
+msgid "After you sign up, pick which of your WordPress sites serve a library and which receive. You only see sites on your Cloud account."
+msgstr ""
+
+#: src/Admin/Cloud_Cards.php:65
+msgid "See pull activity"
+msgstr ""
+
+#: src/Admin/Cloud_Cards.php:66
+msgid "Cloud can show how often a client pulled from a library. Pairing and refresh still run on your WordPress sites."
+msgstr ""
+
+#: src/Admin/Cloud_Cards.php:72
+msgid "One login, every site"
+msgstr ""
+
+#: src/Admin/Cloud_Cards.php:73
+msgid "Create a Nexbrin Cloud account, then Connect each WordPress site. Later you can invite another account to pair across logins."
+msgstr ""
+
+#: src/Admin/Cloud_Cards.php:100
+msgid "Cloud"
+msgstr ""
+
+#. translators: %s: plan_label from Cloud.
+#: src/Admin/Cloud_Cards.php:111
+#: src/Admin/Pro_Cards.php:161
+msgid "Included in %s"
+msgstr ""
+
+#: src/Admin/Cloud_Cards.php:121
+msgid "Connect free"
+msgstr ""
+
+#: src/Admin/Cloud_Page.php:44
+#: src/Admin/Cloud_Page.php:45
+msgid "Connect Account"
+msgstr ""
+
+#: src/Admin/Pattern_Library.php:82
+msgid "Remote pattern"
+msgstr ""
+
+#: src/Admin/Pro_Cards.php:33
+msgid "Add more than one remote library via Nexbrin Cloud. The first Gutenberg pair stays local if you disconnect or hit a Cloud quota."
+msgstr ""
+
+#. translators: 1: Connections in use, 2: Plan max from Cloud.
+#: src/Admin/Pro_Cards.php:38
+msgid "This Cloud plan allows %1$s of %2$s connections. The first Gutenberg pair stays local if you disconnect or hit a quota."
+msgstr ""
+
+#. translators: %s: Plan max from Cloud.
+#: src/Admin/Pro_Cards.php:45
+msgid "This Cloud plan allows up to %s connections. The first Gutenberg pair stays local if you disconnect or hit a quota."
+msgstr ""
+
+#. translators: 1: Max servers, 2: Max clients.
+#: src/Admin/Pro_Cards.php:52
+msgid "Up to %1$s servers and %2$s clients."
+msgstr ""
+
+#: src/Admin/Pro_Cards.php:64
+msgid "Pro capabilities"
+msgstr ""
+
+#: src/Admin/Pro_Cards.php:65
+msgid "Included in your plan"
+msgstr ""
+
+#: src/Admin/Pro_Cards.php:71
+msgid "These are optional. Gutenberg pairing in this zip works without Builder Relay Pro and without a Cloud account."
+msgstr ""
+
+#. translators: %s: plan_label from Cloud entitlements.
+#: src/Admin/Pro_Cards.php:76
+msgid "Builder Relay Pro is active. Cloud lists these as included in %s. Gutenberg pairing stays in the free plugin."
+msgstr ""
+
+#: src/Admin/Pro_Cards.php:81
+msgid "Builder Relay Pro is active on this site. Connect Account to load your Cloud plan label. Gutenberg pairing stays in the free plugin."
+msgstr ""
+
+#: src/Admin/Pro_Cards.php:90
+msgid "Sync Elementor templates with a paired site."
+msgstr ""
+
+#: src/Admin/Pro_Cards.php:97
+msgid "Sync Beaver Builder templates and Lite pages with a paired site."
+msgstr ""
+
+#: src/Admin/Pro_Cards.php:104
+msgid "Import a page when you want a real page on the destination. Templates still refresh into the library."
+msgstr ""
+
+#: src/Admin/Pro_Cards.php:110
+msgid "Extra pairs and Multisite"
+msgstr ""
+
+#: src/Admin/Pro_Cards.php:138
+msgid "Pro"
+msgstr ""
+
+#: src/Admin/Pro_Cards.php:143
+msgid "Get Pro"
+msgstr ""
+
+#: src/Admin/Pro_Cards.php:166
+msgid "Included with Pro"
+msgstr ""
+
+#: src/Admin/Pro_Page.php:48
+#: src/Admin/Pro_Page.php:49
+msgid "Upgrade"
+msgstr ""
+
+#: src/Cloud/Client.php:224
+#: src/Cloud/Wake_Auth.php:136
+msgid "Connect to Nexbrin Cloud first. Installing the plugin is not consent."
+msgstr ""
+
+#: src/Cloud/Client.php:233
+msgid "Nexbrin Cloud is not configured on this site."
+msgstr ""
+
+#: src/Cloud/Client.php:236
+msgid "Nexbrin Cloud must use HTTPS."
+msgstr ""
+
+#: src/Cloud/Client.php:246
+#: src/Cloud/Mock_Gateway.php:57
+#: src/Cloud/Rest_Controller.php:274
+#: src/Cloud/Rest_Controller.php:287
+#: src/Cloud/Rest_Controller.php:310
+#: src/Cloud/Wake_Auth.php:139
+msgid "Connect this site to Nexbrin Cloud first. Your existing local pair still works."
+msgstr ""
+
+#: src/Cloud/Client.php:269
+msgid "Nexbrin Cloud did not return JSON."
+msgstr ""
+
+#: src/Cloud/Client.php:274
+msgid "Nexbrin Cloud request failed."
+msgstr ""
+
+#: src/Cloud/Commands_Controller.php:167
+msgid "Applying Cloud pairs needs Builder Relay Pro. Local pairing codes still work in this zip."
+msgstr ""
+
+#: src/Cloud/Mock_Gateway.php:125
+msgid "Unknown mock Cloud path."
+msgstr ""
+
+#: src/Cloud/Mock_Gateway.php:140
+msgid "Your Nexbrin Cloud plan has no remaining site pairs. Existing pairs still work."
+msgstr ""
+
+#: src/Cloud/Rest_Controller.php:271
+msgid "Cloud sync is not available."
+msgstr ""
+
+#: src/Cloud/Wake_Auth.php:144
+msgid "This site has no Cloud wake secret. Disconnect and Connect again, or wait for the poll fallback."
+msgstr ""
+
+#: src/Cloud/Wake_Auth.php:149
+msgid "Cloud wake product header is not builder-relay."
+msgstr ""
+
+#: src/Cloud/Wake_Auth.php:154
+msgid "Cloud wake timestamp is missing or invalid."
+msgstr ""
+
+#: src/Cloud/Wake_Auth.php:157
+msgid "Cloud wake timestamp is outside the allowed window."
+msgstr ""
+
+#: src/Cloud/Wake_Auth.php:162
+msgid "Cloud wake nonce is missing."
+msgstr ""
+
+#: src/Cloud/Wake_Auth.php:165
+msgid "Cloud wake nonce was already used."
+msgstr ""
+
+#: src/Cloud/Wake_Auth.php:171
+msgid "Cloud wake signature is invalid."
+msgstr ""
+
+#: src/Cloud/Wake_Auth.php:178
+msgid "Cloud wake site_uuid does not match this WordPress site."
+msgstr ""
+
+#: src/Connections/Remote_Client.php:126
+msgid "The remote site did not return JSON."
+msgstr ""
+
+#: src/Connections/Remote_Client.php:131
+msgid "Remote request failed."
+msgstr ""
+
+#: src/Connections/Remote_Client.php:146
+msgid "Remote sites must use HTTPS. HTTP is allowed on local or debug sites."
+msgstr ""
+
+#: src/Connections/Remote_Client.php:149
+msgid "That host is not allowed."
+msgstr ""
+
+#: src/Connections/Remote_Client.php:151
+msgid "Enter a valid site URL."
+msgstr ""
+
+#: src/Connections/Store.php:145
+msgid "This site already has a remote library. Builder Relay Pro on nexbrin.com adds more site connections plus support for Elementor, Beaver Builder, and Multisite."
+msgstr ""
+
+#: src/Connections/Store.php:172
+msgid "Could not save the connection."
+msgstr ""
+
+#: src/Plugin.php:278
+msgid "Builder Relay Pro is in this plugin’s pro/ folder, but WordPress does not load plugins from a subfolder. Copy or symlink that folder to wp-content/plugins/builder-relay-pro and activate Builder Relay Pro. You should then see two rows on Plugins: Builder Relay and Builder Relay Pro."
+msgstr ""
+
+#: src/REST/Admin_Controller.php:265
+msgid "Refresh only this pair. Omit or 0 to refresh every enabled pair."
+msgstr ""
+
+#: src/REST/Admin_Controller.php:406
+msgid "The remote site did not return a connection token."
+msgstr ""
+
+#: src/REST/Admin_Controller.php:447
+#: src/REST/Admin_Controller.php:502
+#: src/REST/Admin_Controller.php:520
+#: src/REST/Admin_Controller.php:584
+#: src/Sync/Catalog_Cache.php:168
+msgid "Connection not found."
+msgstr ""
+
+#: src/REST/Admin_Controller.php:532
+msgid "This site can now serve. On the other site, add this pairing code so they can pull from here (both ways)."
+msgstr ""
+
+#: src/REST/Admin_Controller.php:587
+#: src/Sync/Catalog_Cache.php:157
+msgid "Receiving is turned off on this site."
+msgstr ""
+
+#: src/REST/Admin_Controller.php:601
+msgid "Templates update when you refresh the library. Import is only for pages."
+msgstr ""
+
+#: src/REST/Admin_Controller.php:634
+msgid "Gutenberg is not available."
+msgstr ""
+
+#: src/REST/Admin_Controller.php:663
+msgid "Send a Builder Relay JSON package."
+msgstr ""
+
+#: src/REST/Inbound_Controller.php:147
+msgid "Invalid connection token."
+msgstr ""
+
+#: src/REST/Inbound_Controller.php:150
+msgid "This site is not serving its Gutenberg library right now."
+msgstr ""
+
+#: src/REST/Inbound_Controller.php:164
+msgid "That pairing code is invalid or expired."
+msgstr ""
+
+#: src/REST/Inbound_Controller.php:226
+msgid "That builder is not available on this site."
+msgstr ""
+
+#: src/REST/Inbound_Controller.php:257
+#: src/REST/Inbound_Controller.php:262
+msgid "Media not found."
+msgstr ""
+
+#: src/Sync/Catalog_Cache.php:171
+msgid "This connection is paused or receiving is off."
+msgstr ""
+
+#: src/Sync/Pipeline.php:78
+msgid "That file is not a Builder Relay package."
+msgstr ""
+
+#: src/Sync/Pipeline.php:87
+msgid "This package needs a builder that is not active on this site."
+msgstr ""
+
+#. translators: 1: success count, 2: fail count
+#: src/Sync/Pipeline.php:123
+msgid "Imported %1$d item(s), %2$d failed."
+msgstr ""
